@@ -44,11 +44,29 @@ for (let i = 1; i <= 5; i++) {
 
 // do..while loop (First execute then check condition)
 
-let i = 1;
+// let i = 1;
 
-do {
-    console.log(i);
-    i++;
+// do {
+//     console.log(i);
+//     i++;
+// }
+// while (i <= 5);
+
+// For of Loop (Loop in Array)
+
+// let fruits = ["Apple", "Mango", "Banana"];
+// for (let fruit of fruits) {
+//     console.log(fruit);
+// }
+
+// For.. in Loop (Uses in Objects)
+
+let student = {
+    name: "Ali",
+    age: 20,
+    city: "karachi"
+};
+
+for (let key in student) {
+    console.log(key, student[key]);
 }
-while (i <= 5);
-
