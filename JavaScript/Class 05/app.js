@@ -24,3 +24,11 @@ greet("Mohsin")
 
 // let result = add(10, 20);
 // console.log(result);
+
+// Loops and Its Type
+
+// For Loop (When we know the ending point)
+
+for (let i = 1; i <= 5; i++) {
+    console.log(i);
+}
